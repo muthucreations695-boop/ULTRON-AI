@@ -7,14 +7,27 @@ plugins {
 android {
     namespace = "ai.ultron.mobile"
     compileSdk = 35
+
     defaultConfig {
         applicationId = "ai.ultron.mobile"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.1-offline"
+        versionCode = 3
+        versionName = "1.2-offline"
     }
-    buildFeatures { compose = true }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    buildFeatures {
+        compose = true
+    }
 }
 
 dependencies {
